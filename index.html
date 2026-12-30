@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ZCS All Links</title> <!--Webpage name-->
+    <meta name="description" content="All official links of ZUMS Computer Society — website, social media, community and contact.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="zcs.png" type="image/x-icon"> <!--Webpage icon-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+</head>
+
+<body>
+    <div class="overlay"></div>
+
+    <main class="profile-card">
+
+        <div class="card-top">
+            <button class="action-btn well" onclick="openNotification()" aria-label="Notifications" title="Notifications">
+                <img src="Icons/notification.png" alt="Notification">
+            </button>
+
+            <button class="theme well" id="theme" type="button" role="switch" aria-checked="false" aria-label="Dark mode">
+                <i>
+                    <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v1.5M12 20.5V22M2 12h1.5M20.5 12H22M4.9 4.9 6 6M18 18l1.1 1.1M4.9 19.1 6 18M18 6l1.1-1.1"/></svg>
+                    <svg class="moon" viewBox="0 0 24 24"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
+                </i>
+            </button>
+        </div>
+
+        <img src="zcs.jpg" alt="ZUMS Computer Society" class="profile-image">
+
+        <div class="profile-header">
+            <h1>ZUMS Computer Society</h1>
+
+            <p class="wing-info">Competitive Programming | Cybersecurity &amp; Ethical Hacking<br>AI &amp; ML | Robotics | Esports</p>
+            <p class="bio">ZUMS Computer Society is the official CSE club of ZNRF University of Management Sciences. Here, you can learn and develop skills in Artificial Intelligence, Machine Learning, Robotics, Programming, Cybersecurity, and Ethical Hacking. You will also get opportunities to participate in hackathons, esports tournaments, and other tech-related competitions.</p>
+        </div>
+
+        <div class="social-links">
+            <div class="social-link featured">
+                <span class="icon-well"><img src="Icons/web.png" alt="Website"></span>
+                <a href="https://zumscomputersociety.vercel.app/" target="_blank" rel="noopener">Visit Official ZCS Website</a>
+                <button class="share-btn" onclick="openShareInterface(event)" aria-label="Share website link">•••</button>
+            </div>
+
+            <div class="social-link">
+                <span class="icon-well"><img src="Icons/whatsapp.png" alt="WhatsApp"></span>
+                <a href="https://chat.whatsapp.com/GAfTXdlzD4VHhROptoleHl" target="_blank" rel="noopener">Join ZCS WhatsApp Community</a>
+                <button class="share-btn" onclick="openShareInterface(event)" aria-label="Share WhatsApp link">•••</button>
+            </div>
+
+            <div class="social-link">
+                <span class="icon-well"><img src="Icons/linkedin.png" alt="LinkedIn"></span>
+                <a href="https://www.linkedin.com/company/zums-computer-society" target="_blank" rel="noopener">Follow ZCS LinkedIn Page</a>
+                <button class="share-btn" onclick="openShareInterface(event)" aria-label="Share LinkedIn link">•••</button>
+            </div>
+
+            <div class="social-link">
+                <span class="icon-well"><img src="Icons/facebook.png" alt="Facebook"></span>
+                <a href="https://www.facebook.com/zumscomputersociety" target="_blank" rel="noopener">Follow ZCS Facebook Page</a>
+                <button class="share-btn" onclick="openShareInterface(event)" aria-label="Share Facebook link">•••</button>
+            </div>
+
+            <div class="social-link">
+                <span class="icon-well"><img src="Icons/youtube.png" alt="Youtube"></span>
+                <a href="https://www.youtube.com/@ZUMSComputerSociety" target="_blank" rel="noopener">Subscribe ZCS YouTube Channel</a>
+                <button class="share-btn" onclick="openShareInterface(event)" aria-label="Share YouTube link">•••</button>
+            </div>
+
+            <div class="social-link">
+                <span class="icon-well"><img src="Icons/facebook.png" alt="Facebook"></span>
+                <a href="https://www.facebook.com/groups/zumscomputersociety" target="_blank" rel="noopener">Join ZCS Facebook Group</a>
+                <button class="share-btn" onclick="openShareInterface(event)" aria-label="Share Facebook group link">•••</button>
+            </div>
+
+            <div class="social-link">
+                <span class="icon-well"><img src="Icons/discord.png" alt="Discord"></span>
+                <a href="https://discord.gg/pnzGXpyzsV" target="_blank" rel="noopener">Join ZCS Discord Server</a>
+                <button class="share-btn" onclick="openShareInterface(event)" aria-label="Share Discord link">•••</button>
+            </div>
+
+            <div class="social-link">
+                <span class="icon-well"><img src="Icons/cloudcamp.png" alt="Cloudcamp"></span>
+                <a href="https://cloudcampbd.com/clubs/zums-computer-society" target="_blank" rel="noopener">Join ZCS on CloudCamp</a>
+                <button class="share-btn" onclick="openShareInterface(event)" aria-label="Share CloudCamp link">•••</button>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <a href="https://chat.whatsapp.com/IvfzEVTBe1vDsaREfUFv4x" target="_blank" rel="noopener" aria-label="WhatsApp group 2">
+                <button class="action-btn puck" type="button" aria-label="WhatsApp">
+                    <img src="Icons/whatsapp.png" alt="WhatsApp">
+                </button>
+            </a>
+
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=zumscomputersociety@gmail.com" target="_blank" rel="noopener" aria-label="Email">
+                <button class="action-btn puck" type="button" aria-label="Email">
+                    <img src="Icons/email.png" alt="Email">
+                </button>
+            </a>
+
+            <a href="https://maps.app.goo.gl/S2vYQKAiG2MeyhKP6" target="_blank" rel="noopener" aria-label="Location">
+                <button class="action-btn puck" type="button" aria-label="Location">
+                    <img src="Icons/map.png" alt="Location">
+                </button>
+            </a>
+        </div>
+    </main>
+
+    <p class="note">© 2026 ZUMS Computer Society. All rights reserved.</p>
+
+    <div class="share-overlay" id="shareOverlay"></div>
+
+    <div class="share-interface" id="shareInterface" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+        <div class="share-header">
+            <h3 id="shareTitle">Share link</h3>
+            <button class="close-btn" onclick="closeShareInterface()" aria-label="Close share dialog">⤫</button>
+        </div>
+        <div class="share-options">
+            <div class="share-option" onclick="shareOnPlatform('facebook')">
+                <img src="Icons/facebook(1).png" alt="Facebook">
+                <span>Facebook</span>
+            </div>
+            <div class="share-option" onclick="shareOnPlatform('whatsapp')">
+                <img src="Icons/whatsapp.png" alt="WhatsApp">
+                <span>WhatsApp</span>
+            </div>
+            <div class="share-option" onclick="shareOnPlatform('linkedin')">
+                <img src="Icons/linkedin(1).png" alt="LinkedIn">
+                <span>LinkedIn</span>
+            </div>
+        </div>
+        <div class="copy-link">
+            <input type="text" id="linkToCopy" value="https://zumscomputersociety.vercel.app/" readonly> <!--Main Link-->
+            <button onclick="copyLink()">Copy link</button>
+        </div>
+    </div>
+
+    <div class="notification-terminal" id="notificationTerminal">
+        <p>$://Notification part is under construction.../&#128679</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
